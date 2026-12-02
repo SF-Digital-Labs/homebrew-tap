@@ -6,22 +6,22 @@
 class Aoraki < Formula
   desc "Ship code to the Aoraki cloud from your terminal, by hand or by agent"
   homepage "https://sf-digital-labs.github.io/aoraki-cli/"
-  version "0.5.1"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.5.1/aoraki-aarch64-apple-darwin.tar.gz"
-      sha256 "ad0edc3612fc413530dc02ade56e6dc74b79e5d07984f6e00dfd8ba746d7fa62"
+      url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.6.0/aoraki-aarch64-apple-darwin.tar.gz"
+      sha256 "be1e0d3ed4a77619b999f40c2ec8d6dc7e775ed441400cd0b1872a973656533c"
     else
-      url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.5.1/aoraki-x86_64-apple-darwin.tar.gz"
-      sha256 "ecebddd05849bb9fa867477d825bf69f5f99de6b4ec5e113f304fbc5c62da11e"
+      url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.6.0/aoraki-x86_64-apple-darwin.tar.gz"
+      sha256 "19871d9adfeaaded9e418923c7d0c340ab025a4b506069ff2b3dcfe94dc5a38a"
     end
   end
 
   on_linux do
-    url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.5.1/aoraki-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "828acd4511be310e0f080342f9bb40dbb0e103fb201f7f1b079ec4b4437adff3"
+    url "https://github.com/SF-Digital-Labs/aoraki-cli/releases/download/v0.6.0/aoraki-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "ac2610ea74be501d7dd2b4cb825fd1bf9b71759e2974a7ebdd26c8c00e8b099d"
   end
 
   def install
