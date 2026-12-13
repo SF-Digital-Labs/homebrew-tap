@@ -59,10 +59,14 @@ jobs:
 
             def install
               bin.install "aoraki"
+              # aok: the same program by its short name (aoraki-cli 0.7.0+;
+              # older releases answer to it too, with aoraki in their hints)
+              bin.install_symlink "aoraki" => "aok"
             end
 
             test do
               assert_match "aoraki", shell_output("#{bin}/aoraki --version")
+              assert_match "aoraki", shell_output("#{bin}/aok --version")
             end
           end
           EOF
